@@ -1,4 +1,4 @@
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&width=500&lines=Hi%2C+I'm+Kavish+%F0%9F%91%8B;Data+Science+%40+IIT+Madras;Data+Science+%7C+ML+%7C+Applied+AI)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&width=500&lines=Hi%2C+I'm+Kavish+%F0%9F%91%8B;Data+Science+%40+IIT+Madras;Exploring+Data+%C2%B7+Building+Models)
 
 # Kavish Pal Singh
 
