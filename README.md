@@ -77,7 +77,7 @@ Built a multi-role web app from scratch — good exercise in thinking about syst
 
 ---
 
-Open to **Data Science and Machine Learning internship opportunities in 2026**
+Open to **Data Science and Machine Learning internship opportunities in 2027**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kavishpalsingh)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://kaggle.com/kavishpalsingh)
