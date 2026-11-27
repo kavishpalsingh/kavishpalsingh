@@ -30,7 +30,7 @@ Six-month capstone on real transaction data from a Top-50 global freight forward
 
 - Restructured **10,000+ transaction records** across 9 regional hubs
 - Reclaimed **~30%** misclassified operational data via comment log parsing
-- Identified that overall revenue stagnation was driven by **Nominated Shipments** — largely outside local control — while **Direct Shipments** showed **~32% revenue** and **~51% profit efficiency** gains YoY
+- Identified that overall revenue stagnation was driven by **Nominated Shipments** — largely outside local control — while **Direct Shipments** grew **7.4% YoY**, with revenue and profit per chargeable weight up **~32%** and **~51%**
 - Diagnosed a **48% drop in new customer acquisition** limiting Direct Shipment growth
 - Presented strategic roadmap to senior management recommending focus on scaling Direct Shipments via ERP/CRM adoption and Account-Based Marketing strategies.
 ---
@@ -62,6 +62,8 @@ Built a multi-role web app from scratch — good exercise in thinking about syst
 
 ## 🏅 Highlights
 
+- 🎓 **Certificate of Merit, IIT Madras** — CGPA 9.00–9.50 at the Foundation & Diploma levels · 2026
+- 🥇 **NPTEL Course Topper** — Decision-Making Under Uncertainty · Elite + Silver · 81% · 2026
 - 🥇 **NPTEL Elite + Gold** — Organizational Behaviour · Top 1% among 4,436 candidates · 97%
 - 🏆 **School Topper** — Computer Science, CBSE Class XII · 99%
 - 🟡 **HackerRank SQL Gold Badge** · Basic, Intermediate & Advanced Certified
@@ -71,13 +73,12 @@ Built a multi-role web app from scratch — good exercise in thinking about syst
 
 ## 🔍 Currently Exploring
 
-- Deep Learning, Large Language Models and AI
-- Kaggle classification and regression competitions
+- Deep learning with PyTorch
 - DS/ML focused LeetCode problems
 
 ---
 
-Open to **Data Science and Machine Learning internship opportunities in 2027**
+Open to **Data Science and Machine Learning internship opportunities**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kavishpalsingh)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://kaggle.com/kavishpalsingh)
