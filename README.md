@@ -64,7 +64,7 @@ Built a multi-role web app from scratch — good exercise in thinking about syst
 
 - 🎓 **Certificate of Merit, IIT Madras** — CGPA 9.00–9.50 at the Foundation & Diploma levels · 2026
 - 🥇 **NPTEL Course Topper** — *Decision-Making Under Uncertainty* · **81%** · *Elite + Silver* · 2026 · [View Results](https://nptel.ac.in/courses/110106134?tab=stats#:~:text=Kavish%20Pal%20Singh)
-- 🥇 **NPTEL Elite + Gold** — Organizational Behaviour · Top 1% among 4,436 candidates · 97%
+- 🥇 **NPTEL Elite + Gold** — *Organizational Behaviour* · **97%** · *Top 1% among 4,436 candidates* · 2025 · [View Results](https://nptel.ac.in/courses/110106145?tab=stats&term=noc25-mg80#statistics:~:text=Kavish%20Pal%20Singh)
 - 🏆 **School Topper** — Computer Science, CBSE Class XII · 99%
 - 🟡 **HackerRank SQL Gold Badge** · Basic, Intermediate & Advanced Certified
 - 📊 **BCG X Forage** — Data for Decision Makers Job Simulation · May 2026
